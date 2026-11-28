@@ -1,0 +1,6 @@
+# Use Python 3.11 on Linux
+tfx==1.21.0
+pandas
+matplotlib
+notebook
+ipykernel
