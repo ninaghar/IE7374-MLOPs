@@ -1,0 +1,18 @@
+
+# Local LLM
+ollama
+
+# Data processing
+pandas
+datasets
+
+# Machine learning evaluation
+scikit-learn
+
+# Data visualization
+matplotlib
+seaborn
+
+# Jupyter Notebook
+jupyter
+ipykernel
